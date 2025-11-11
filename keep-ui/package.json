@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@auth/core": "^0.38.0",
+    "@azure/identity": "^4.13.0",
     "@boiseitguru/cookie-cutter": "^0.2.3",
     "@copilotkit/react-core": "^1.8.11",
     "@copilotkit/react-textarea": "^1.8.11",
